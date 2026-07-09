@@ -1,2 +1,1 @@
-# KahaniCraft-AI-v2
-KahaniCraft-AI
+KahaniCraft-AI-v2
